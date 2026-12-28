@@ -106,7 +106,7 @@
 		<jakarta.transaction.api.version>2.0.1</jakarta.transaction.api.version>
 		<jbig2.imageio.version>3.0.5</jbig2.imageio.version>
 		<jcifs.version>3.0.7-SNAPSHOT</jcifs.version>
-		<jhighlight.version>2.0.0</jhighlight.version>
+		<jhighlight.version>2.0.1-SNAPSHOT</jhighlight.version>
 		<jlha.version>0.06-05</jlha.version>
 		<jodconverter.version>5.1.1</jodconverter.version>
 		<jakarta.jstl.api.version>3.0.2</jakarta.jstl.api.version>
