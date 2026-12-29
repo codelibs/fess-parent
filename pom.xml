@@ -89,7 +89,7 @@
 		<handlebars.version>4.6.1</handlebars.version>
 		<httpcomponents.core.version>4.4.16</httpcomponents.core.version>
 		<httpcomponents.version>4.5.14</httpcomponents.version>
-		<httpclient5.version>5.6.5</httpclient5.version>
+		<httpclient5.version>5.7</httpclient5.version>
 		<icu4j.version>79.1</icu4j.version>
 		<!-- Jackson 3 (groupId tools.jackson.*) is used by Fess' own code. -->
 		<jackson.version>3.2.4</jackson.version>
@@ -113,15 +113,15 @@
 		<jakarta.jstl.version>3.0.1</jakarta.jstl.version>
 		<jakarta.transaction.version>2.0.1</jakarta.transaction.version>
 		<kryo.version>5.7.1</kryo.version>
-		<log4j.version>2.25.5</log4j.version>
+		<log4j.version>2.26.1</log4j.version>
 		<log4j.ecs.version>1.8.0</log4j.ecs.version>
 		<lucene.version>10.6.0</lucene.version>
 		<nekohtml.version>3.0.5-SNAPSHOT</nekohtml.version>
 		<okhttp.version>5.5.1</okhttp.version>
 		<pdfbox.version>3.0.8</pdfbox.version>
 		<playwright.version>1.66.1</playwright.version>
-		<poi.version>6.0.0</poi.version>
-		<s3.version>2.61.4</s3.version>
+		<poi.version>6.0.1</poi.version>
+		<s3.version>2.61.7</s3.version>
 		<sai.version>0.4.0</sai.version>
 		<slf4j.version>1.7.36</slf4j.version>
 		<tika.version>4.3.0</tika.version>
