@@ -92,7 +92,7 @@
 		<httpclient5.version>5.7</httpclient5.version>
 		<icu4j.version>79.1</icu4j.version>
 		<!-- Jackson 3 (groupId tools.jackson.*) is used by Fess' own code. -->
-		<jackson.version>3.2.4</jackson.version>
+		<jackson.version>3.3.1</jackson.version>
 		<!-- Jackson 2 (groupId com.fasterxml.jackson.*) still ships in the Fess war for the plugins
 		     that compile against it, such as the Microsoft 365 (Graph SDK), Box and SharePoint data
 		     stores, and for log4j-core's YAML configuration support. -->
